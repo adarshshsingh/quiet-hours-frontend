@@ -226,10 +226,11 @@ export default function App() {
             <h3>Rules</h3>
             <ul>
               {rules.map((r) => (
-                <li key={r.id}>
-                  <b>{r.trigger}</b> -> {profiles.find((p) => p.id === r.profile_id)?.name || r.profile_id} ({r.exception_policy})
-                  <button onClick={() => toggleRule(r.id)}>{r.enabled ? "Disable" : "Enable"}</button>
-                </li>
+                  <li key={r.id}>
+                    <b>{r.trigger}</b>{" -> "}
+                    {profiles.find((p) => p.id === r.profile_id)?.name || r.profile_id} ({r.exception_policy})
+                    <button onClick={() => toggleRule(r.id)}>{r.enabled ? "Disable" : "Enable"}</button>
+                  </li>
               ))}
             </ul>
           </article>
