@@ -1,0 +1,171 @@
+:root {
+  --bg: #071120;
+  --panel: #0f1f3a;
+  --line: #2b4270;
+  --text: #e7eeff;
+  --muted: #9fb1d8;
+  --accent: #66e3ad;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  background: radial-gradient(circle at 15% 0%, #163468, transparent 35%), #071120;
+  color: var(--text);
+}
+
+.page {
+  width: min(1100px, 94vw);
+  margin: 24px auto;
+  display: grid;
+  gap: 12px;
+}
+
+.hero,
+.tabs,
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(15, 31, 58, 0.85);
+}
+
+.hero {
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 12px;
+}
+
+.eyebrow {
+  color: #ffbf74;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  margin: 0;
+}
+
+h1 {
+  margin: 6px 0;
+}
+
+.sub,
+.status,
+.hint {
+  color: var(--muted);
+}
+
+.stats {
+  display: grid;
+  gap: 8px;
+}
+
+.stats div {
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.stats b {
+  display: block;
+}
+
+.tabs {
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.tabs button.active {
+  background: rgba(102, 227, 173, 0.2);
+  color: var(--text);
+}
+
+.panel {
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.panel.two {
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+}
+
+.panel.one {
+  grid-template-columns: 1fr;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.card li {
+  border: 1px solid rgba(159, 177, 216, 0.25);
+  border-radius: 8px;
+  padding: 8px;
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--muted);
+}
+
+input,
+select,
+button {
+  font-family: inherit;
+}
+
+input,
+select {
+  width: 100%;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(159, 177, 216, 0.35);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+  padding: 9px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(120deg, #66e3ad, #58cbe0);
+  color: #052632;
+  font-weight: 700;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .panel.two {
+    grid-template-columns: 1fr;
+  }
+}
